@@ -1,0 +1,13 @@
+﻿Feature,Chi-square,P-value,DOF,Conclusion
+higher,8.353141630382195,0.003850210443867274,1,Statistically significant
+romantic,3.3451455139367656,0.06740351881393333,1,Not statistically significant
+schoolsup,3.33069426065056,0.06799816590050796,1,Not statistically significant
+guardian,5.31837518230842,0.07000507138819786,2,Not statistically significant
+paid,3.0075711349479524,0.0828763901066483,1,Not statistically significant
+Mjob,5.3031673070196845,0.2575805731620897,4,Not statistically significant
+internet,1.1762420889026677,0.2781223614805821,1,Not statistically significant
+famsup,1.138601673581746,0.2859479949107493,1,Not statistically significant
+famsize,0.5089949500770806,0.47557425845124546,1,Not statistically significant
+Pstatus,0.48991628472224347,0.483964650286848,1,Not statistically significant
+Fjob,2.080416181979764,0.7209710587384928,4,Not statistically significant
+activities,0.01949685441539781,0.8889514378601399,1,Not statistically significant
